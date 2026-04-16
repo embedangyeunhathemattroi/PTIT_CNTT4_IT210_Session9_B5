@@ -1,0 +1,22 @@
+<!DOCTYPE html>
+<html xmlns:th="http://www.thymeleaf.org">
+<head>
+    <meta charset="UTF-8">
+    <title>I18N Demo</title>
+</head>
+<body>
+
+<h2 th:text="#{hello}"></h2>
+
+<p th:text="#{cart}"></p>
+<p th:text="#{promo}"></p>
+
+<hr>
+
+<!-- Nút đổi ngôn ngữ -->
+<a href="?lang=en">English</a> |
+<a href="?lang=ja">日本語</a> |
+<a href="?lang=ko">한국어</a>
+
+</body>
+</html>
